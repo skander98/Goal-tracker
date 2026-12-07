@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Almost at the summit">
+  <rect width="640" height="300" fill="#fbe3dd"/>
+  <circle cx="530" cy="70" r="36" fill="#ffd36b"/>
+  <path d="M0 300 L184 116 L280 204 L392 60 L640 300Z" fill="#e5432a"/>
+  <path d="M392 60 L352 100 L376 112 L400 92 L428 112Z" fill="#fff"/>
+  <path d="M0 300 L140 208 L240 300Z" fill="#b8321f"/>
+  <line x1="392" y1="60" x2="392" y2="20" stroke="#15171b" stroke-width="6"/>
+  <path d="M392 20 L428 30 L392 40Z" fill="#15171b"/>
+  <circle cx="352" cy="108" r="10" fill="#15171b"/>
+  <path d="M352 118 L344 144 M352 124 L368 112 M344 144 L332 160 M344 144 L356 160" stroke="#15171b" stroke-width="6" stroke-linecap="round"/>
+  <text x="24" y="278" font-family="-apple-system, sans-serif" font-size="22" font-weight="700" fill="#fff">Almost at the top!</text>
+</svg>

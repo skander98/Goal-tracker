@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Goal Tracker</title>
+  <meta name="description" content="Daily tasks, goals and stats — works offline, data stays on your phone.">
+  <meta name="theme-color" content="#e5432a">
+
+  <!-- iPhone home-screen app settings -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Goals">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="./icons/icon-192.png">
+  <link rel="manifest" href="./manifest.json">
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- Lock screen (only used when Firebase login is configured) -->
+  <div id="lock" class="lock" hidden></div>
+
+  <div id="app" class="app">
+    <header id="hdr" class="hdr"></header>
+    <main id="main" class="main"></main>
+  </div>
+
+  <!-- Left side menu -->
+  <div id="drawer" class="drawer" aria-hidden="true">
+    <div class="scrim" data-act="closeMenu"></div>
+    <nav id="menu" class="menu" aria-label="Menu"></nav>
+  </div>
+
+  <!-- Bottom sheet for the task / goal forms -->
+  <div id="sheet" class="sheetw" hidden>
+    <div id="sheetBody" class="sheet" role="dialog" aria-modal="true"></div>
+  </div>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <!-- Hidden file input used by "Import backup" -->
+  <input type="file" id="importFile" accept="application/json,.json" hidden>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
