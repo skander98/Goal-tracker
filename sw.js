@@ -3,7 +3,7 @@
 // IMPORTANT: every time you change any file of the app, increase VERSION
 // (e.g. 'v2', 'v3' …). That is how phones notice there is an update.
 
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = `goal-tracker-${VERSION}`;
 
 // The app's own files, cached on install.
